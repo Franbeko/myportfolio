@@ -50,11 +50,11 @@ const Footer = ({ darkMode }) => {
             <ul className="footer-contact-info">
               <li>
                 <FaEnvelope className="footer-contact-icon" />
-                <a href="mailto:franciskhhaizel@gmail.com">franciskhhaizel@gmail.com</a>
+                <a href="mailto:kojotechsolutions@gmail.com">kojotechsolutions@gmail.com</a>
               </li>
               <li>
                 <FaEnvelope className="footer-contact-icon" />
-                <a href="mailto:kojotechsolutions@gmail.com">kojotechsolutions@gmail.com</a>
+                <a href="mailto:franciskhhaizel@gmail.com">franciskhhaizel@gmail.com</a>
               </li>
               <li>
                 <FaMapMarkerAlt className="footer-contact-icon" />
