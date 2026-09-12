@@ -44,12 +44,12 @@ const Projects = ({ darkMode }) => {
     },
     {
       id: 2,
-      title: 'Expense Tracker Web App',
-      description: 'Developed with React, Next.js, Tailwind, and Drizzle ORM, this secure finance tracking system provides authentication and real-time analytics for managing personal finances.',
-      image: '/projects/project2.png',
-      tech: ['React', 'Next.js', 'Clerk', 'Drizzle ORM'],
-      liveDemo: 'https://finly-kohl.vercel.app/',
-      github: 'https://github.com/Franbeko/Finly'
+      title: 'P-ZEL Ghana Chop Bar – Food Delivery Platform',
+      description: 'Built a full-stack food delivery platform with real-time order tracking, admin dashboard, and secure checkout for a Ghanaian restaurant.',
+      image: '/projects/project9.png',
+      tech: ['React', 'Vite', 'Node.js', 'MongoDB', 'Socket.io', 'Tailwind', 'Vercel'],
+      liveDemo: 'https://pzelghanachopbar.com/',
+      github: 'https://github.com/Franbeko/pzel-ghana-chop-bar'
     },
     {
       id: 3,
@@ -77,6 +77,15 @@ const Projects = ({ darkMode }) => {
       tech: ['React', 'Vite', 'MongoDB', 'Express', 'Socket.io', 'Tailwind CSS', 'Cloudinary'],
       liveDemo: 'https://your-chatbot.com',
       github: 'https://github.com/yourusername/chatbot'
+    },
+    {
+      id: 6,
+      title: 'Expense Tracker Web App',
+      description: 'Developed with React, Next.js, Tailwind, and Drizzle ORM, this secure finance tracking system provides authentication and real-time analytics for managing personal finances.',
+      image: '/projects/project2.png',
+      tech: ['React', 'Next.js', 'Clerk', 'Drizzle ORM'],
+      liveDemo: 'https://finly-kohl.vercel.app/',
+      github: 'https://github.com/Franbeko/Finly'
     }
   ];
 

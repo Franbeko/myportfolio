@@ -31,22 +31,27 @@ const Hero = ({ darkMode, isPlaying, toggleMusic }) => {
               >
                 <a href="#projects" className="shimmer-btn-text">View my work</a>
               </ShimmerButton>
-              <ShimmerButton
-                className="resume-btn"
-                background="#64ffda"
-                shimmerColor="#ffffff"
-                shimmerSize="0.05em"
+              <a
+                href="/resume/Francis_Kojo_Haizel_Resume.pdf"
+                download="Francis_Kojo_Haizel_Resume.pdf"
+                className="resume-download-link"
+                style={{ textDecoration: 'none', display: 'inline-block' }}
               >
-                <a
-                  href="/resume/Francis_Kojo_Haizel_Resume.pdf"
-                  download
-                  className="shimmer-btn-text"
-                  style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}
+                <ShimmerButton
+                  className="resume-btn"
+                  background="#64ffda"
+                  shimmerColor="#ffffff"
+                  shimmerSize="0.05em"
                 >
-                  <FaDownload className="resume-icon" />
-                  Download My Resume
-                </a>
-              </ShimmerButton>
+                  <span
+                    className="shimmer-btn-text"
+                    style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}
+                  >
+                    <FaDownload className="resume-icon" />
+                    Download My Resume
+                  </span>
+                </ShimmerButton>
+              </a>
             </div>
           </div>
 
